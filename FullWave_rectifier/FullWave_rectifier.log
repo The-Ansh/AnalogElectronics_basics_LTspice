@@ -1,0 +1,16 @@
+LTspice 26.2.1 for Windows
+Circuit: D:\IISc\TA\LTSpice sims\FullWave_rectifier\FullWave_rectifier.net
+Start Time: Fri Dec 11 18:38:25 2026
+solver = Normal
+Maximum thread count: 16
+tnom = 27
+temp = 27
+method = trap
+.OP point found by inspection.
+.OP point found by inspection.
+
+Files loaded:
+D:\IISc\TA\LTSpice sims\FullWave_rectifier\FullWave_rectifier.net
+C:\Users\Ansh\AppData\Local\LTspice\lib\cmp\standard.dio
+
+Total elapsed time: 0.094 seconds.
